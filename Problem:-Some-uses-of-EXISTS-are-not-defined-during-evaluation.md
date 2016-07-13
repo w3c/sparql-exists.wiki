@@ -1,16 +1,16 @@
 The evalution of exists in 18.6 is only defined for graph patterns.
 
 In
-  SELECT ?x WHERE {
-    ?x :p :c .
-    FILTER EXISTS { SELECT ?y { ?y :q :c . } } }
+    SELECT ?x WHERE {
+      ?x :p :c .
+      FILTER EXISTS { SELECT ?y { ?y :q :c . } } }
 the argument to exists ends up being a ToMultiSet, which is not listed under
 "Graph Pattern" in the table of SPARQL algebra symbols in 18.2.
 
 In
-  SELECT ?x WHERE {
-    ?x :p :c .
-    FILTER EXISTS { VALUES ( ?y ) { ( :d ) } } }
+    SELECT ?x WHERE {
+      ?x :p :c .
+      FILTER EXISTS { VALUES ( ?y ) { ( :d ) } } }
 the argument to exists ends up being a multiset, which is not specified as
 being in the SPARQL algebra at all.
 
