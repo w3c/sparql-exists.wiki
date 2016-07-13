@@ -27,6 +27,7 @@ this happens (but not at the top level of an EXISTS) is the last example of
 18.2.3.
 
 Example tests (with other problems) in
-https://github.com/pfps/rdf-tests/tree/gh-pages/sparql11/data-sparql11/exists:
-existsSubQuery10.rq
-existsValues01.rq
+https://github.com/pfps/rdf-tests/blob/gh-pages/sparql11/data-sparql11/exists/manifest.ttl
+- 
+existsSubQuery10
+existsValues01
