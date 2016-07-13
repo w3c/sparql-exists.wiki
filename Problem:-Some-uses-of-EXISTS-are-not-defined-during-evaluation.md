@@ -26,8 +26,23 @@ pattern symbol, ToMultiSet or a multiset, respectively.  An example of where
 this happens (but not at the top level of an EXISTS) is the last example of
 18.2.3.
 
+Proposed Solution:
+
+Add wording to 18.2 indicating that ToMultiSet and multiset are to be considered as Graph Patterns for the purposes of exists.
+
 Example tests (with other problems) in
-https://github.com/pfps/rdf-tests/blob/gh-pages/sparql11/data-sparql11/exists/manifest.ttl
-- 
-existsSubQuery10
-existsValues01
+https://github.com/pfps/rdf-tests/blob/gh-pages/sparql11/data-sparql11/exists/manifest.ttl :
+
+* existsSubQuery10
+** Query: https://github.com/pfps/rdf-tests/blob/gh-pages/sparql11/data-sparql11/exists/existsSubquery10.rq
+** Data: https://github.com/pfps/rdf-tests/blob/gh-pages/sparql11/data-sparql11/exists/existsbpb.ttl
+** Result: https://github.com/pfps/rdf-tests/blob/gh-pages/sparql11/data-sparql11/exists/existsSubquery01.srx
+* existsValues01
+** Query: https://github.com/pfps/rdf-tests/blob/gh-pages/sparql11/data-sparql11/exists/existsValues01.srx
+** Data: https://github.com/pfps/rdf-tests/blob/gh-pages/sparql11/data-sparql11/exists/existsbpb.ttl
+** Result: https://github.com/pfps/rdf-tests/blob/gh-pages/sparql11/data-sparql11/exists/existsValues01.srx
+
+Proposed Errata:
+
+At the end of 18.2 (i.e., just before 18.2.1) add
+"Elements of the SPARQL algebra whose top-level construct is in the Graph Pattern column above are considered to be graph patterns.  As well, elements of the SPARQL algebra whose top-level construct is ToMultSet are also considered to be graph patterns as are multisets of solution mappings."
