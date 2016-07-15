@@ -72,4 +72,18 @@ Add wording to 18.2 indicating that ToMultiSet and multiset are to be considered
 At the end of 18.2 (i.e., just before 18.2.1) add 
 > "Elements of the SPARQL algebra whose top-level construct is in the Graph Pattern column above are considered to be graph patterns.  As well, elements of the SPARQL algebra whose top-level construct is ToMultSet are also considered to be graph patterns as are multisets of solution mappings."
 
+PFPS version:
+
+> query-errata-N:
+
+> Section 18.2 Translation to the SPARQL Algebra" intro (end):
+
+> ToMultiSet can be used where a graph pattern is mentioned below because the
+> outcome of evaluating a graph pattern is a multiset.
+
+> Multisets of solution mappings are elements of the SPARQL algebra.  Multisets
+> of solution mappings count as graph patterns.
+
+
+
 ### Discussion
