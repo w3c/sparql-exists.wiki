@@ -40,10 +40,32 @@ https://github.com/pfps/rdf-tests/blob/gh-pages/sparql11/data-sparql11/exists/ma
  * Data: https://github.com/pfps/rdf-tests/blob/gh-pages/sparql11/data-sparql11/exists/existsbpb.ttl
  * Result: https://github.com/pfps/rdf-tests/blob/gh-pages/sparql11/data-sparql11/exists/existsSubquery01.srx
 * existsValues01
- * Query: https://github.com/pfps/rdf-tests/blob/gh-pages/sparql11/data-sparql11/exists/existsValues01.srx
+ * Query: https://github.com/pfps/rdf-tests/blob/gh-pages/sparql11/data-sparql11/exists/existsValues01.rq
  * Data: https://github.com/pfps/rdf-tests/blob/gh-pages/sparql11/data-sparql11/exists/existsbpb.ttl
  * Result: https://github.com/pfps/rdf-tests/blob/gh-pages/sparql11/data-sparql11/exists/existsValues01.srx
 
+<ul>
+ <li><h4>existsValues01</h4>
+ <p>... a brief account, why the result is correct ...</p>
+ <dt><dl>
+  <dd>Query:<dd>
+  <dt><pre>
+    prefix : &lt;http://www.example.org/>
+    SELECT ?x WHERE {
+      ?x :p :b .
+      FILTER EXISTS { VALUES (?x) { ( :c ) } }
+    }</pre></dt>
+ <dd>Data:</dd><dt><pre>
+    @prefix : &lt;http://www.example.org/> .
+    :b :p :b .<pre></dt>
+ <dd>Result:</dd><dt><pre>
+--------
+| x    |
+========
+| :b   |
+--------</pre></dt>
+ </li>
+</ul>
 ***
 ### Solution
 Add wording to 18.2 indicating that ToMultiSet and multiset are to be considered as Graph Patterns for the purposes of exists. 
