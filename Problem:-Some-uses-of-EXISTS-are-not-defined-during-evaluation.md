@@ -34,13 +34,13 @@ Example tests (with other problems) in
 https://github.com/pfps/rdf-tests/blob/gh-pages/sparql11/data-sparql11/exists/manifest.ttl :
 
 * existsSubQuery10
-** Query: https://github.com/pfps/rdf-tests/blob/gh-pages/sparql11/data-sparql11/exists/existsSubquery10.rq
-** Data: https://github.com/pfps/rdf-tests/blob/gh-pages/sparql11/data-sparql11/exists/existsbpb.ttl
-** Result: https://github.com/pfps/rdf-tests/blob/gh-pages/sparql11/data-sparql11/exists/existsSubquery01.srx
+ * Query: https://github.com/pfps/rdf-tests/blob/gh-pages/sparql11/data-sparql11/exists/existsSubquery10.rq
+ * Data: https://github.com/pfps/rdf-tests/blob/gh-pages/sparql11/data-sparql11/exists/existsbpb.ttl
+ * Result: https://github.com/pfps/rdf-tests/blob/gh-pages/sparql11/data-sparql11/exists/existsSubquery01.srx
 * existsValues01
-** Query: https://github.com/pfps/rdf-tests/blob/gh-pages/sparql11/data-sparql11/exists/existsValues01.srx
-** Data: https://github.com/pfps/rdf-tests/blob/gh-pages/sparql11/data-sparql11/exists/existsbpb.ttl
-** Result: https://github.com/pfps/rdf-tests/blob/gh-pages/sparql11/data-sparql11/exists/existsValues01.srx
+ * Query: https://github.com/pfps/rdf-tests/blob/gh-pages/sparql11/data-sparql11/exists/existsValues01.srx
+ * Data: https://github.com/pfps/rdf-tests/blob/gh-pages/sparql11/data-sparql11/exists/existsbpb.ttl
+ * Result: https://github.com/pfps/rdf-tests/blob/gh-pages/sparql11/data-sparql11/exists/existsValues01.srx
 
 Proposed Errata:
 
