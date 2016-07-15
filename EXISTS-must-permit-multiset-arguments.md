@@ -1,5 +1,9 @@
-The evalution of exists in 18.6 is only defined for graph patterns.
+##  Permit Multiset Arguments
 
+The [text in 18.6](http://www.w3.org/TR/2013/REC-sparql11-query-20130321/#defn_PropertyPathExpr#defn_evalExists) defines the evaluation of EXISTS for graph patterns only.
+
+***
+### Problem Statement
 In
 
     SELECT ?x WHERE {
@@ -26,10 +30,8 @@ pattern symbol, ToMultiSet or a multiset, respectively.  An example of where
 this happens (but not at the top level of an EXISTS) is the last example of
 18.2.3.
 
-Proposed Solution:
-
-Add wording to 18.2 indicating that ToMultiSet and multiset are to be considered as Graph Patterns for the purposes of exists.
-
+***
+### Examples
 Example tests (with other problems) in
 https://github.com/pfps/rdf-tests/blob/gh-pages/sparql11/data-sparql11/exists/manifest.ttl :
 
@@ -42,7 +44,8 @@ https://github.com/pfps/rdf-tests/blob/gh-pages/sparql11/data-sparql11/exists/ma
  * Data: https://github.com/pfps/rdf-tests/blob/gh-pages/sparql11/data-sparql11/exists/existsbpb.ttl
  * Result: https://github.com/pfps/rdf-tests/blob/gh-pages/sparql11/data-sparql11/exists/existsValues01.srx
 
-Proposed Errata:
-
-At the end of 18.2 (i.e., just before 18.2.1) add
-"Elements of the SPARQL algebra whose top-level construct is in the Graph Pattern column above are considered to be graph patterns.  As well, elements of the SPARQL algebra whose top-level construct is ToMultSet are also considered to be graph patterns as are multisets of solution mappings."
+***
+### Solution
+Add wording to 18.2 indicating that ToMultiSet and multiset are to be considered as Graph Patterns for the purposes of exists. 
+At the end of 18.2 (i.e., just before 18.2.1) add 
+> "Elements of the SPARQL algebra whose top-level construct is in the Graph Pattern column above are considered to be graph patterns.  As well, elements of the SPARQL algebra whose top-level construct is ToMultSet are also considered to be graph patterns as are multisets of solution mappings."
