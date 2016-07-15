@@ -71,3 +71,5 @@ https://github.com/pfps/rdf-tests/blob/gh-pages/sparql11/data-sparql11/exists/ma
 Add wording to 18.2 indicating that ToMultiSet and multiset are to be considered as Graph Patterns for the purposes of exists. 
 At the end of 18.2 (i.e., just before 18.2.1) add 
 > "Elements of the SPARQL algebra whose top-level construct is in the Graph Pattern column above are considered to be graph patterns.  As well, elements of the SPARQL algebra whose top-level construct is ToMultSet are also considered to be graph patterns as are multisets of solution mappings."
+
+### Discussion
