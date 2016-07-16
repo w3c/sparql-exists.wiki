@@ -18,7 +18,15 @@ i.e., the algebraic expression that ends up being evaluated is
 
     Join ( { { ( ?x, _:c ) } } , BGP( ?x :q :b ) )
 
-The details of how this would work involve adding a new construct, say Initial, and have EXISTS { P } translated to
+which then produces the expected result that there are no solutions, instead of a solution with ?x mapping to :e.
+
+
+
+The details of how this would work involve adding a new construct, say Initial, and have 
+
+    EXISTS { P } 
+
+translated to
 
     exists( t, translate { Initial(t) P } )
 
