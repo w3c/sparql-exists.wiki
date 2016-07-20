@@ -32,8 +32,8 @@ translated to
 
 which would then usually end up as
 
-   exists( t, Join( Initial(t) P' )
+    exists( t, Join( Initial(t) P' )
 
-where t is a fresh token used to distinguish between different EXISTS constructs and P' is the translation of P.  Then the evaluation of exists( t, P ) takes the solution mapping S, replaces Initial(t) with S in P, and evaluates the result.
+Here t is a fresh token used to distinguish between different EXISTS constructs and P' is the translation of P.  Then the evaluation of exists( t, P ) takes the solution mapping S, replaces Initial(t) with S in P, and evaluates the result.
 
 This is the simplest version of solution injection.  It would also be possible to insert Initial(t) in multiple places, e.g., at the beginning of every group graph pattern in the argument to EXISTS.  To completely emulate the substitution definition of EXISTS is very difficult because of how MINUS works.
