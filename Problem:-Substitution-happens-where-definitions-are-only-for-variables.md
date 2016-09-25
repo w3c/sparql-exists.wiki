@@ -18,7 +18,7 @@ This also affects Extend, multisets, BOUND, and maybe other constructs.  It may 
 Making these illegal is far too harsh.  
 
 The following is a reasonable query that would become illegal.
-
+  
    SELECT ?x WHERE {
       ?x :a :b .
       FILTER NOT EXISTS { 
