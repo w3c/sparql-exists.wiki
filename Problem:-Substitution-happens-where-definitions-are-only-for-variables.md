@@ -19,7 +19,7 @@ Making these illegal is far too harsh.
 
 The following is a reasonable query that would become illegal.
 
- |  SELECT ?x WHERE {
+   SELECT ?x WHERE {
       ?x :a :b .
       FILTER NOT EXISTS { 
         SELECT (?y AS ?x) WHERE { 
