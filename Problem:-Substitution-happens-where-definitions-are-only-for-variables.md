@@ -13,3 +13,24 @@ However Project is only defined in 18.5 for variables in its second argument.
 
 This also affects Extend, multisets, BOUND, and maybe other constructs.  It may be that each different construct requires a different solution.
 
+***
+
+Making these illegal is far too harsh.  
+
+The following is a reasonable query that would become illegal.
+
+ |  SELECT ?x WHERE {
+      ?x :a :b .
+      FILTER NOT EXISTS { 
+        SELECT (?y AS ?x) WHERE { 
+          ?y ?z ?w .
+        } GROUP BY ?y ?z HAVING ( COUNT(*) > 5 )
+    } }
+
+The above query has an obvious meaning and has utility.
+
+***
+
+### Solution
+
+The problem here is substitution.  The solution is, then, to define exists using something other than substitution.
